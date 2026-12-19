@@ -13,3 +13,4 @@
 - Frontend: React, Vite
 - База данных: SQLite (dev) / PostgreSQL (prod)
 - Мобильный клиент: Expo / React Native (в планах)
+
