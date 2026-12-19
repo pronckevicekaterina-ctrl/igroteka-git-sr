@@ -7,3 +7,9 @@
 4. Корзина и применение промокодов.
 5. Личный кабинет с историей заказов.
 6. Панель менеджера для управления играми, заказами и промокодами.
+
+## Стек технологий
+- Backend: Python, Django, Django REST Framework, JWT
+- Frontend: React, Vite
+- База данных: SQLite (dev) / PostgreSQL (prod)
+- Мобильный клиент: Expo / React Native (в планах)
